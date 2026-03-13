@@ -1,0 +1,152 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\lib\adminlte\css\adminlte.min.css
+wwwroot\lib\adminlte\js\adminlte.min.js
+wwwroot\lib\bootstrap\css\bootstrap.min.css
+wwwroot\lib\bootstrap\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\chartjs\chart.min.js
+wwwroot\lib\fontawesome\css\all.min.css
+wwwroot\lib\fontawesome\webfonts\fa-brands-400.woff2
+wwwroot\lib\fontawesome\webfonts\fa-regular-400.woff2
+wwwroot\lib\fontawesome\webfonts\fa-solid-900.woff2
+wwwroot\lib\fonts\tajawal\Tajawal-Bold.woff2
+wwwroot\lib\fonts\tajawal\Tajawal-Medium.woff2
+wwwroot\lib\fonts\tajawal\Tajawal-Regular.woff2
+wwwroot\lib\fonts\tajawal\tajawal.css
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\toastr\toastr.min.css
+wwwroot\lib\toastr\toastr.min.js
+wwwroot\uploads\logos\logo_f9756178-6242-4994-b975-4ca93b4f40a5.png
+G:\All Projects\POS\IMS\wwwroot\css\site.css
+G:\All Projects\POS\IMS\wwwroot\favicon.ico
+G:\All Projects\POS\IMS\wwwroot\js\site.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation\dist\additional-methods.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery-validation\LICENSE.md
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\dist\jquery.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\dist\jquery.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\dist\jquery.min.map
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\dist\jquery.slim.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\dist\jquery.slim.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\dist\jquery.slim.min.map
+G:\All Projects\POS\IMS\wwwroot\lib\jquery\LICENSE.txt
+G:\All Projects\POS\IMS\wwwroot\lib\adminlte\css\adminlte.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\adminlte\js\adminlte.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\css\bootstrap.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\css\bootstrap.rtl.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\chartjs\chart.min.js
+G:\All Projects\POS\IMS\wwwroot\lib\fontawesome\css\all.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\fonts\tajawal\tajawal.css
+G:\All Projects\POS\IMS\wwwroot\lib\toastr\toastr.min.css
+G:\All Projects\POS\IMS\wwwroot\lib\toastr\toastr.min.js

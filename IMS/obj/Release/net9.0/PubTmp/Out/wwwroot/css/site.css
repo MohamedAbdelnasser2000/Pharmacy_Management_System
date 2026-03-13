@@ -1,0 +1,653 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+:root {
+  --ims-primary: #0a1f44; /* كحلي */
+  --ims-secondary: #d4af37; /* ذهبي */
+  --ims-light: #f5f7fb;
+  --ims-muted: #6c757d;
+}
+
+body {
+  background-color: var(--ims-light);
+  color: #1f2a38;
+  font-family: "Tajawal", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  direction: rtl;
+  text-align: right;
+}
+
+/* RTL Support */
+* {
+  direction: rtl;
+  text-align: right;
+}
+
+input, textarea, select {
+  text-align: right;
+  direction: rtl;
+}
+
+.form-control, .form-select {
+  text-align: right;
+  direction: rtl;
+}
+
+.table {
+  text-align: right;
+  direction: rtl;
+}
+
+.modal-body, .modal-header, .modal-footer {
+  text-align: right;
+  direction: rtl;
+}
+
+.alert {
+  text-align: right;
+  direction: rtl;
+}
+
+.card-body, .card-header, .card-footer {
+  text-align: right;
+  direction: rtl;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem var(--ims-secondary);
+}
+
+.layout-navbar {
+  background: linear-gradient(135deg, var(--ims-primary), #050f24);
+  border-bottom: 3px solid var(--ims-secondary);
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--ims-secondary) !important;
+}
+
+.sidebar-dark-primary {
+  background-color: var(--ims-primary) !important;
+}
+
+.main-sidebar {
+  right: 0;
+  left: auto;
+}
+
+body.sidebar-mini .main-sidebar {
+  right: 0;
+  left: auto;
+}
+
+.content-wrapper,
+.main-footer,
+.main-header {
+  margin-right: 250px;
+  margin-left: 0 !important;
+  transition: margin-right 0.3s ease-in-out, margin-left 0.3s ease-in-out;
+}
+
+body.sidebar-collapse .content-wrapper,
+body.sidebar-collapse .main-footer,
+body.sidebar-collapse .main-header {
+  margin-right: 0;
+  margin-left: 0 !important;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link:hover {
+  background-color: rgba(212, 175, 55, 0.15);
+  color: var(--ims-secondary) !important;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(10, 31, 68, 0.08);
+}
+
+.card-header {
+  background: transparent;
+  border-bottom: none;
+  font-weight: 600;
+  color: var(--ims-primary);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+}
+
+.card-primary {
+  background: linear-gradient(135deg, var(--ims-primary), #112d5c);
+  color: #fff;
+}
+
+.card-secondary {
+  background: linear-gradient(135deg, var(--ims-secondary), #b4891f);
+  color: #fff;
+}
+
+.table thead th {
+  background-color: var(--ims-primary);
+  color: #fff;
+  border: none;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(10, 31, 68, 0.05);
+}
+
+.badge-low-stock {
+  background-color: rgba(212, 175, 55, 0.15);
+  color: var(--ims-primary);
+  font-weight: 600;
+}
+
+.main-footer {
+  background: var(--ims-primary);
+  color: #fff;
+  border-top: 3px solid var(--ims-secondary);
+}
+
+.content-wrapper {
+  background-color: var(--ims-light);
+}
+
+.nav-sidebar .nav-item .nav-icon {
+  color: var(--ims-secondary);
+}
+
+.brand-link {
+  background: var(--ims-primary);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  border-bottom: 3px solid var(--ims-secondary);
+}
+
+.brand-link:hover {
+  color: var(--ims-secondary) !important;
+}
+
+/* Additional RTL Fixes */
+.text-start {
+  text-align: right !important;
+}
+
+.text-end {
+  text-align: left !important;
+}
+
+.float-start {
+  float: right !important;
+}
+
+.float-end {
+  float: left !important;
+}
+
+.me-auto {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+}
+
+.ms-auto {
+  margin-right: auto !important;
+  margin-left: 0 !important;
+}
+
+.pe-0 {
+  padding-left: 0 !important;
+  padding-right: inherit !important;
+}
+
+.ps-0 {
+  padding-right: 0 !important;
+  padding-left: inherit !important;
+}
+
+.breadcrumb {
+  direction: rtl;
+  text-align: right;
+}
+
+.dropdown-menu {
+  text-align: right;
+  direction: rtl;
+}
+
+.input-group {
+  direction: rtl;
+}
+
+.input-group > :not(:first-child) {
+  margin-right: -1px;
+  margin-left: 0;
+}
+
+.pagination {
+  direction: rtl;
+}
+
+/* Fix for number inputs */
+input[type="number"] {
+  text-align: right;
+}
+
+/* Fix for checkboxes and radios */
+.form-check {
+  text-align: right;
+  padding-right: 1.5em;
+  padding-left: 0;
+}
+
+.form-check-input {
+  float: right;
+  margin-right: -1.5em;
+  margin-left: 0;
+}
+
+/* Sidebar fixes */
+.nav-sidebar .nav-link {
+  text-align: right;
+}
+
+.nav-sidebar .nav-icon {
+  margin-left: 0.5rem;
+  margin-right: 0;
+}
+
+/* Table fixes */
+.table th, .table td {
+  text-align: right;
+}
+
+/* Button group fixes */
+.btn-group {
+  direction: rtl;
+}
+
+/* ============================================
+   Responsive Design for Mobile Devices
+   ============================================ */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 767.98px) {
+  /* Hide sidebar on mobile by default */
+  body.sidebar-mini .main-sidebar {
+    margin-right: -250px;
+  }
+  
+  body.sidebar-mini.sidebar-open .main-sidebar {
+    margin-right: 0;
+  }
+  
+  /* Adjust content wrapper */
+  .content-wrapper {
+    margin-right: 0 !important;
+  }
+  
+  /* Make cards full width */
+  .card {
+    margin-bottom: 1rem;
+  }
+  
+  /* Stack columns vertically */
+  .row > [class*="col-"] {
+    margin-bottom: 1rem;
+  }
+  
+  /* Make tables scrollable horizontally */
+  .table-responsive {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .table {
+    min-width: 600px;
+    font-size: 0.875rem;
+  }
+  
+  .table th,
+  .table td {
+    padding: 0.5rem;
+    white-space: nowrap;
+  }
+  
+  /* Adjust button sizes */
+  .btn {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+  }
+  
+  .btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+  
+  /* Stack form elements */
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  /* Adjust card headers */
+  .card-header {
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+  }
+  
+  .card-body {
+    padding: 1rem;
+  }
+  
+  /* Make breadcrumbs smaller */
+  .breadcrumb {
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem;
+  }
+  
+  /* Adjust navbar */
+  .main-header {
+    padding: 0.5rem 1rem;
+  }
+  
+  /* Hide some columns in tables on mobile */
+  .table .d-none-mobile {
+    display: none !important;
+  }
+  
+  /* Make modals full screen on mobile */
+  .modal-dialog {
+    margin: 0;
+    max-width: 100%;
+    height: 100vh;
+  }
+  
+  .modal-content {
+    height: 100%;
+    border-radius: 0;
+  }
+  
+  /* Adjust statistics cards */
+  .small-box {
+    margin-bottom: 1rem;
+  }
+  
+  /* Stack action buttons vertically */
+  .btn-group-vertical {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .btn-group-vertical .btn {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Adjust content header */
+  .content-header h1 {
+    font-size: 1.5rem;
+  }
+  
+  /* Make input groups stack */
+  .input-group {
+    flex-wrap: wrap;
+  }
+  
+  /* Adjust pagination */
+  .pagination {
+    font-size: 0.875rem;
+  }
+  
+  .pagination .page-link {
+    padding: 0.375rem 0.75rem;
+  }
+  
+  /* Fix dropdown menus */
+  .dropdown-menu {
+    position: absolute !important;
+    max-width: 90vw;
+  }
+  
+  /* Adjust alerts */
+  .alert {
+    font-size: 0.875rem;
+    padding: 0.75rem 1rem;
+  }
+  
+  /* Make images responsive */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Adjust product rows in create forms */
+  .product-row .row {
+    margin-bottom: 1rem;
+  }
+  
+  .product-row .col-md-5,
+  .product-row .col-md-2,
+  .product-row .col-md-1 {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Fix navbar brand */
+  .navbar-brand {
+    font-size: 1rem;
+  }
+  
+  /* Adjust sidebar menu */
+  .nav-sidebar .nav-link {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+  
+  .nav-sidebar .nav-icon {
+    font-size: 1rem;
+  }
+  
+  /* Fix float elements */
+  .float-sm-end {
+    float: none !important;
+  }
+  
+  /* Center breadcrumbs on mobile */
+  .breadcrumb {
+    justify-content: center;
+  }
+  
+  /* Stack dashboard cards */
+  .info-box {
+    margin-bottom: 1rem;
+  }
+  
+  /* Adjust chart containers */
+  canvas {
+    max-width: 100%;
+    height: auto !important;
+  }
+  
+  /* Reduce statistics card numbers on mobile */
+  .small-box h3,
+  .info-box-number,
+  .card-body h3 {
+    font-size: 1.0rem !important;
+  }
+  
+  .small-box h2,
+  .card-body h2 {
+    font-size: 1.0rem !important;
+  }
+}
+
+/* Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  /* Further reduce font sizes */
+  body {
+    font-size: 0.875rem;
+  }
+  
+  h1 {
+    font-size: 1.75rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+  }
+  
+  h4 {
+    font-size: 1.1rem;
+  }
+  
+  h5 {
+    font-size: 1rem;
+  }
+  
+  /* Reduce padding */
+  .container-fluid {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  
+  .card-body {
+    padding: 0.75rem;
+  }
+  
+  /* Make buttons full width */
+  .btn-block-mobile {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Adjust table font size */
+  .table {
+    font-size: 0.75rem;
+  }
+  
+  /* Reduce form control size */
+  .form-control,
+  .form-select {
+    font-size: 0.875rem;
+    padding: 0.375rem 0.75rem;
+  }
+  
+  /* Stack all columns */
+  [class*="col-"] {
+    width: 100%;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  
+  /* Further reduce statistics card numbers */
+  .small-box h3,
+  .info-box-number,
+  .card-body h3,
+  .small-box h2,
+  .card-body h2 {
+    font-size: 0.9rem !important;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  /* Adjust sidebar */
+  .main-sidebar {
+    width: 200px;
+  }
+  
+  .content-wrapper {
+    margin-right: 200px;
+  }
+  
+  /* Adjust table font size */
+  .table {
+    font-size: 0.9rem;
+  }
+  
+  /* Adjust card padding */
+  .card-body {
+    padding: 1.25rem;
+  }
+}
+
+/* Print styles */
+@media print {
+  /* Hide unnecessary elements */
+  .main-header,
+  .main-sidebar,
+  .content-header,
+  .btn,
+  .breadcrumb,
+  .no-print {
+    display: none !important;
+  }
+  
+  /* Adjust content wrapper */
+  .content-wrapper {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  /* Full width for print */
+  .container-fluid {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  /* Remove shadows and borders */
+  .card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+  
+  /* Adjust font sizes */
+  body {
+    font-size: 12pt;
+  }
+  
+  /* Page breaks */
+  .page-break {
+    page-break-after: always;
+  }
+  
+  /* Prevent breaking inside elements */
+  .card,
+  .table,
+  tr,
+  img {
+    page-break-inside: avoid;
+  }
+}
